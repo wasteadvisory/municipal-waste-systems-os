@@ -1,0 +1,93 @@
+# Municipal Waste Systems OS — new repo scaffold (local)
+
+# 1) Create repo folder
+mkdir municipal-waste-systems-os
+cd municipal-waste-systems-os
+
+# 2) Initialize git + default branch
+git init
+git branch -M main
+
+# 3) Create a solid README.md
+cat > README.md <<'EOF'
+# Municipal Waste Systems OS (MWS OS)
+
+Municipal Waste Systems OS is a structured operating system for public-sector waste, recycling, and organics programs—combining advisory workflows, readiness scoring, compliance intelligence, and decision-ready deliverables into a repeatable framework.
+
+This repository is the canonical source for:
+- Product + advisory system documentation
+- Standard operating procedures (SOPs)
+- Templates and deliverables (council packets, risk registers, decision matrices)
+- Data model + integration specs (lightweight, practical)
+- Security + governance statements for municipal procurement
+
+---
+
+## What This Is
+
+MWS OS is designed to help cities move from **targets → execution** by providing:
+- **Program architecture:** how waste systems are structured (contracts, routes, facilities, diversion streams)
+- **Procurement + governance:** contract risk allocation, renew vs rebid decision frameworks, RFP structures
+- **Performance systems:** KPIs, scorecards, reporting cadence, root-cause analysis
+- **Compliance intelligence:** mandate tracking + operational translation
+- **Council-ready outputs:** briefings, Q&A packets, defensible decisions
+
+---
+
+## Who It’s For
+
+- City Managers / CAOs
+- Public Works & Solid Waste Directors
+- Sustainability / Climate Offices
+- Regional authorities and utilities
+- Procurement and legal stakeholders supporting waste contracts
+
+---
+
+## Core Modules
+
+1. **Readiness & Risk**
+   - Readiness scorecard
+   - Risk register (fiscal, operational, political, compliance)
+   - Go/No-Go memos
+
+2. **Contract & Procurement Governance**
+   - Contract assessment (terms, escalators, fuel indices)
+   - Risk allocation framework
+   - Renew vs rebid financial modeling framework
+   - RFP + evaluation scaffolds
+
+3. **Operations & Diversion**
+   - Service model design (franchise vs open market vs hybrid)
+   - Route/service standards and contamination controls
+   - Organics implementation planning
+
+4. **Performance & Reporting**
+   - KPI system (diversion, contamination, service reliability, cost/HH)
+   - Executive dashboards (monthly/quarterly)
+   - Corrective action playbooks
+
+5. **Data & Integrations (GovTech-light)**
+   - Data schema for core waste system entities
+   - API integration patterns (finance, CRM, 311, hauler reporting)
+   - Minimal viable analytics stack guidance
+
+---
+
+## Deliverables Library (Standard Outputs)
+
+Each engagement typically produces structured documentation formatted for council packets, executive briefings, and procurement files:
+
+- Systems Assessment Memorandum
+- Executive Summary Deck
+- Decision Framework Matrix
+- Risk Register
+- Readiness Scorecard
+- Financial Modeling Workbook (5–10 year scenarios)
+- Strategic Roadmap + Implementation Timeline
+- Go/No-Go Memorandum
+- Final Advisory Memorandum
+
+---
+
+## Repository Structure (Proposed)
